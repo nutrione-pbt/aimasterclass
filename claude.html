@@ -492,7 +492,7 @@ pre { margin: 0; padding: 12px 16px 16px; overflow-x: auto; white-space: pre-wra
 
   <h3 id="p2-loop">에이전트가 일하는 방식: 작업 루프</h3>
   <p>예시 ②에서 Claude Code는 한 번 답하고 멈추지 않았어요. 목표를 받고, 계획을 세우고, 도구로 실행하고, 결과를 확인했습니다. 잘못된 게 있으면 고치고 다시 확인해요. 이렇게 <b>일이 끝날 때까지 도는 순환</b>을 작업 루프라고 부릅니다.</p>
-  <svg class="loop" viewBox="0 0 600 380" role="img" aria-label="목표에서 시작해 계획, 도구 사용, 결과 확인, 수정이 반복되는 에이전트 루프">
+  <svg class="loop" viewBox="0 0 600 380" role="img" aria-label="목표에서 시작해 계획, 실행, 결과 확인, 수정이 반복되는 에이전트 루프">
     <circle cx="390" cy="195" r="130" fill="none" stroke="var(--line)" stroke-width="3"/>
     <g fill="var(--accent)">
       <path d="M-9,-8 L9,0 L-9,8 Z" transform="translate(482,103) rotate(45)"/>
@@ -508,7 +508,7 @@ pre { margin: 0; padding: 12px 16px 16px; overflow-x: auto; white-space: pre-wra
       <rect x="325" y="42" width="130" height="46" rx="23" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
       <text x="390" y="72" fill="var(--text)">계획</text>
       <rect x="455" y="172" width="130" height="46" rx="23" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
-      <text x="520" y="202" fill="var(--text)">도구 사용</text>
+      <text x="520" y="202" fill="var(--text)">실행</text>
       <rect x="325" y="302" width="130" height="46" rx="23" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
       <text x="390" y="332" fill="var(--text)">결과 확인</text>
       <rect x="195" y="172" width="130" height="46" rx="23" fill="var(--surface)" stroke="var(--accent)" stroke-width="2"/>
@@ -523,19 +523,11 @@ pre { margin: 0; padding: 12px 16px 16px; overflow-x: auto; white-space: pre-wra
     <tr><th>루프 단계</th><th>예시 ②에서 일어난 일</th></tr>
     <tr><td class="nowrap">목표</td><td>"업무별 폴더로 정리해줘. 삭제·이름 변경은 하지 마" (사람이 정함)</td></tr>
     <tr><td class="nowrap">계획</td><td>파일 8개를 읽고 4개 폴더로 나누는 기준을 세움</td></tr>
-    <tr><td class="nowrap">도구 사용</td><td>폴더 4개를 만들고 파일 8개를 옮김</td></tr>
+    <tr><td class="nowrap">실행</td><td>폴더 4개를 만들고 파일 8개를 옮김</td></tr>
     <tr><td class="nowrap">결과 확인</td><td>8개가 모두 옮겨졌는지, 이름이 그대로인지 확인</td></tr>
     <tr><td class="nowrap">수정</td><td>잘못 들어간 파일이 있으면 다시 옮기고, 다시 확인</td></tr>
   </table></div>
-  <div class="note key"><span class="note-k">📌 핵심</span><div>에이전트는 "목표를 끝낼 때까지 계획 → 실행 → 확인 → 수정을 반복하는 작업 루프"입니다. 챗봇은 한 번 답하면 멈춰요.</div></div>
-
-  <h3 id="p2-traits">에이전트의 네 가지 특징 (예시로 보기)</h3>
-  <div class="grid-2">
-    <div class="box"><div class="k">01</div><h4>목표지향성</h4><p>"무엇을 답할까"가 아니라 "무엇을 끝낼까"를 봐요.</p><p class="ex">예시 ②: 분류 방법 설명이 아니라 <b>정리된 폴더</b>를 목표로 움직였어요.</p></div>
-    <div class="box"><div class="k">02</div><h4>맥락 인식</h4><p>폴더, 파일 이름, 이전 대화, 실행 결과를 보고 지금 상황을 판단해요.</p><p class="ex">예시 ②: <b>파일 이름과 확장자를 직접 읽고</b> 어떤 업무 파일인지 판단했어요.</p></div>
-    <div class="box"><div class="k">03</div><h4>도구 사용</h4><p>말로 설명하는 대신 파일, 브라우저, 업무 앱을 직접 다뤄요.</p><p class="ex">예시 ②: <b>폴더 만들기, 파일 옮기기</b>를 직접 실행했어요.</p></div>
-    <div class="box"><div class="k">04</div><h4>결과 검증</h4><p>실행한 뒤 결과를 다시 보고, 틀린 게 있으면 고쳐요.</p><p class="ex">예시 ②: 옮긴 뒤 <b>8개가 다 있는지, 이름이 그대로인지</b> 다시 확인했어요.</p></div>
-  </div>
+  <div class="note key"><span class="note-k">📌 핵심</span><div>에이전트는 "목표를 끝낼 때까지 계획 → 실행 → 결과 확인 → 수정을 반복하는 작업 루프"입니다. 챗봇은 한 번 답하면 멈춰요.</div></div>
 
   <h3 id="p2-steps">에이전트에게 일을 맡기는 5단계 흐름</h3>
   <div class="flow"><span class="s">1 읽기</span><span class="a">→</span><span class="s">2 기준 확인</span><span class="a">→</span><span class="s dark">3 실행</span><span class="a">→</span><span class="s">4 검토</span><span class="a">→</span><span class="s">5 수정</span></div>
@@ -1207,7 +1199,7 @@ report-writing/
     <tr><td>서비스 (플랫폼)</td><td>우리가 접속해서 쓰는 AI 앱. Claude, ChatGPT, Gemini</td></tr>
     <tr><td>모델</td><td>서비스 안에서 실제로 답을 만드는 두뇌. Fable, Opus, Sonnet, Haiku 등</td></tr>
     <tr><td>LLM · Foundation Model</td><td>방대한 데이터로 미리 학습해 글을 이해하고 쓰는 대형 AI 모델</td></tr>
-    <tr><td>에이전트</td><td>목표를 받아 계획·도구 사용·확인을 반복하며 일을 끝내는 AI</td></tr>
+    <tr><td>에이전트</td><td>목표를 받아 계획·실행·결과 확인·수정을 반복하며 일을 끝내는 AI</td></tr>
     <tr><td>토큰</td><td>AI가 글을 처리하는 단위. 사용량 계산 기준</td></tr>
     <tr><td>컨텍스트</td><td>AI가 지금 대화에서 참고하는 정보 전체</td></tr>
     <tr><td>프롬프트 캐싱</td><td>앞 대화를 읽고 계산한 결과를 서버에 잠시 보관해 토큰을 아끼는 기능(보관된 결과는 캐시). 기억이 아니라 속도·비용만 달라짐. 마지막 메시지 후 60분 동안 쉬면 사라짐</td></tr>
