@@ -296,7 +296,7 @@ pre { margin: 0; padding: 12px 16px 16px; overflow-x: auto; white-space: pre-wra
     <div class="grid-2" style="margin:0">
       <div class="box"><div class="k">PART 01</div><h4>Claude 이해하기</h4><p>대표 AI 서비스, Claude 모델 종류, 웹과 데스크톱, 주요 기능, 토큰과 컨텍스트</p></div>
       <div class="box"><div class="k">PART 02</div><h4>챗봇에서 에이전트로</h4><p>Claude Chat과 Claude Code에 같은 일을 시켜보며 보는 챗봇과 에이전트의 차이</p></div>
-      <div class="box"><div class="k">PART 03</div><h4>Claude Code 기본기</h4><p>Code 탭 화면, 작업 폴더, 권한 모드, 계획 모드, 세션 관리, 사이드 채팅·분할 보기, 리모트 컨트롤, 아티팩트, Mods</p></div>
+      <div class="box"><div class="k">PART 03</div><h4>Claude Code 기본기</h4><p>Code 탭 화면, 작업 폴더, 권한 모드, 계획 모드, 세션 관리, 사이드 채팅·분할 보기, 리모트 컨트롤, 예약됨, 아티팩트, Mods</p></div>
       <div class="box"><div class="k">PART 04</div><h4>CLAUDE.md</h4><p>마크다운(.md) 파일의 개념, 같은 방식으로 반복하게 만드는 폴더별 업무지시서</p></div>
       <div class="box"><div class="k">PART 05</div><h4>커넥터와 MCP</h4><p>메일, 메신저, 일정, 웹 화면 같은 외부 도구 연결</p></div>
       <div class="box"><div class="k">PART 06</div><h4>Agent Skills</h4><p>반복 업무 절차를 저장해두고 필요할 때 꺼내 쓰기</p></div>
@@ -572,7 +572,7 @@ pre { margin: 0; padding: 12px 16px 16px; overflow-x: auto; white-space: pre-wra
   <div class="part-head">
     <span class="badge">PART 03</span>
     <h2>Claude Code 기본기</h2>
-    <p class="part-desc">Desktop 앱의 Code 탭을 기준으로 화면 구성, 작업 폴더, 권한 모드, 계획 모드, 자주 쓰는 입력 방법, 세션 관리를 정리하고, 사이드 채팅·분할 보기·리모트 컨트롤·아티팩트·Mods처럼 작업을 편하게 해주는 기능을 소개합니다.</p>
+    <p class="part-desc">Desktop 앱의 Code 탭을 기준으로 화면 구성, 작업 폴더, 권한 모드, 계획 모드, 자주 쓰는 입력 방법, 세션 관리를 정리하고, 사이드 채팅·분할 보기·리모트 컨트롤·예약됨·아티팩트·Mods처럼 작업을 편하게 해주는 기능을 소개합니다.</p>
   </div>
 
   <h3 id="p4-screen">Code 탭 화면 둘러보기</h3>
@@ -694,6 +694,26 @@ pre { margin: 0; padding: 12px 16px 16px; overflow-x: auto; white-space: pre-wra
     <tr><td>다른 기기는 리모컨</td><td>휴대폰이나 다른 PC에서 보내는 지시도 내 PC의 작업 폴더와 권한 모드 기준으로 실행됨</td></tr>
   </table></div>
   <div class="note warn"><span class="note-k">⚠️ 주의</span><div>공용 PC에서 열었다면 작업이 끝난 뒤 꼭 로그아웃하세요.</div></div>
+
+  <h3 id="p4-schedule">예약됨: 정해진 시간에 알아서 일하게 하기</h3>
+  <p>사이드바의 <b>예약됨</b>에 작업을 등록해 두면, 정해 둔 시간마다 Claude가 알아서 일을 합니다. 매주 하는 자료 조사나 매일 아침 정리처럼 <b>반복되는 일</b>을 맡기기 좋습니다.</p>
+  <h4>만드는 방법</h4>
+  <div class="grid-2">
+    <div class="box hl"><div class="k">방법 1 · 가장 쉬움</div><h4>대화에서 말로 시키기</h4><p>아무 세션에서 <b>언제, 무엇을</b> 할지 그대로 말합니다. Claude가 이름·일정·할 일을 정리해 예약 작업으로 만들어 줍니다.</p><p class="ex">예: "매주 월요일 오전 9시에 지난주 디자인 트렌드 뉴스를 5개로 요약해줘"</p></div>
+    <div class="box"><div class="k">방법 2</div><h4>예약됨 메뉴에서 직접 만들기</h4><p>사이드바 <b>예약됨 &gt; 새 작업</b>을 누르고 이름, 할 일, 작업 폴더, 반복 주기를 정한 뒤 <b>만들기</b>를 누릅니다.</p><p class="ex">반복 주기: 매시간 · 매일 · 평일 · 매주 · 수동(누를 때만)</p></div>
+  </div>
+  <h4>관리하는 방법</h4>
+  <p>사이드바 <b>예약됨</b>에서 작업을 누르면 아래 일을 할 수 있습니다.</p>
+  <div class="table-wrap"><table>
+    <tr><th>하고 싶은 일</th><th>이렇게 하세요</th></tr>
+    <tr><td>바로 한 번 돌려보기</td><td><b>지금 실행</b>. 처음 만들었을 때 한 번 돌려 보고 결과를 확인</td></tr>
+    <tr><td>잠시 멈추기</td><td>상태를 <b>일시 중지</b>로 바꾸기. 다시 켜면 이어서 실행</td></tr>
+    <tr><td>할 일·주기 바꾸기</td><td><b>편집</b>(연필 아이콘)</td></tr>
+    <tr><td>지난 결과 보기</td><td><b>기록</b>에서 실행 하나를 누르면 그때의 세션이 열림</td></tr>
+    <tr><td>없애기</td><td><b>삭제</b></td></tr>
+  </table></div>
+  <div class="note warn"><span class="note-k">⚠️ 주의</span><div>예약 작업은 <b>내 PC에서 Claude 앱이 켜져 있고, PC가 깨어 있을 때만</b> 실행됩니다. 앱을 끄거나 PC가 절전 모드에 들어가면 그 시간의 실행은 건너뛰고, 다시 켜면 놓친 것 중 <b>가장 최근 1번만</b> 대신 실행합니다.</div></div>
+  <p class="muted">※ 메뉴 이름과 위치는 앱 버전에 따라 조금 다를 수 있습니다.</p>
 
   <h3 id="p4-artifact">아티팩트: 문서·슬라이드·디자인 만들기</h3>
   <p>사이드바의 <b>아티팩트</b>에서는 바로 쓸 수 있는 결과물을 만들 수 있습니다. 유형을 고르고 만들 내용을 말하면, Claude가 화면에서 실시간으로 채워 갑니다. 만든 결과물은 처음에는 <b>나만 볼 수 있는 비공개 페이지</b>이고, 필요하면 링크로 공유합니다.</p>
@@ -1124,6 +1144,7 @@ report-writing/
     <tr><td>작업 중에 궁금한 게 생겼을 때</td><td>사이드 채팅</td></tr>
     <tr><td>두 작업을 나란히 보며 진행할 때</td><td>분할 보기</td></tr>
     <tr><td>자리를 비워도 작업을 확인하고 싶을 때</td><td>리모트 컨트롤 + 휴대폰 Claude 앱 · 다른 PC 브라우저</td></tr>
+    <tr><td>매일·매주 같은 시간에 하는 일을 맡기고 싶을 때</td><td>예약됨 (앱이 켜져 있어야 실행)</td></tr>
     <tr><td>카드뉴스·슬라이드·문서 초안이 필요할 때</td><td>아티팩트</td></tr>
     <tr><td>매번 쓰는 체크리스트를 화면에 띄워두고 싶을 때</td><td>Mods</td></tr>
   </table></div>
@@ -1148,6 +1169,7 @@ report-writing/
         <li><b>⋯ 메뉴</b>: 사이드 채팅 · 분할 보기</li>
         <li><b>+ 버튼</b>: 파일 첨부 · 폴더 추가 · 커넥터 · 슬래시 명령</li>
         <li><b>사용자 지정</b>: Skill · 커넥터 관리</li>
+        <li><b>예약됨</b>: 정해진 시간에 반복할 작업</li>
         <li><code>/init</code> CLAUDE.md 초안 · <code>/compact</code> 대화 요약</li>
       </ul>
     </div>
@@ -1179,6 +1201,7 @@ report-writing/
     <tr><td>사이드 채팅</td><td>작업 중에 따로 질문하는 옆 대화창. 메인 작업에 섞이지 않음</td></tr>
     <tr><td>분할 보기</td><td>세션 두 개를 한 화면에 나란히 띄우는 기능</td></tr>
     <tr><td>리모트 컨트롤</td><td>내 PC에서 돌아가는 세션을 휴대폰 Claude 앱이나 다른 PC의 브라우저로 이어서 보고 지시하는 기능</td></tr>
+    <tr><td>예약됨</td><td>정해 둔 시간마다 Claude가 알아서 작업을 실행하는 기능. 내 PC에서 앱이 켜져 있어야 실행됨</td></tr>
     <tr><td>Mods</td><td>Claude 앱 화면에 직접 만들어 붙이거나 화면을 바꾸는 기능. 패널, 알림, 슬래시 명령, 상태 표시줄 등</td></tr>
     <tr><td>마크다운 (.md)</td><td>글자와 간단한 기호(#, - 등)로 제목·목록을 표시하는 텍스트 파일</td></tr>
     <tr><td>CLAUDE.md</td><td>폴더마다 두는 업무지시서. 대화 시작 시 자동으로 읽음</td></tr>
