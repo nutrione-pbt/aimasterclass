@@ -329,8 +329,8 @@ pre { margin: 0; padding: 12px 16px 16px; overflow-x: auto; white-space: pre-wra
     <div class="table-wrap" style="margin:0"><table>
       <tr><th>항목</th><th>링크</th><th>설명</th></tr>
       <tr><td class="nowrap">Claude Desktop 앱</td><td class="nowrap"><a href="https://claude.com/download" target="_blank" rel="noopener">다운로드 ↗</a></td><td>Chat과 Code 탭을 쓰는 기본 앱. 설치 후 로그인하고 Code 탭이 보이는지 확인</td></tr>
-      <tr><td class="nowrap">Git</td><td class="nowrap"><a href="https://git-scm.com/downloads/win" target="_blank" rel="noopener">Windows ↗</a> · <a href="https://git-scm.com/downloads/mac" target="_blank" rel="noopener">Mac ↗</a></td><td>Claude가 Bash 명령을 실행할 때 사용. Mac은 대부분 이미 있음</td></tr>
-      <tr><td class="nowrap">Python</td><td class="nowrap"><a href="https://www.python.org/downloads/" target="_blank" rel="noopener">다운로드 ↗</a></td><td>엑셀·데이터 정리 같은 자동화 작업과 Python 기반 MCP 실행에 사용. Windows는 설치 첫 화면에서 "Add python.exe to PATH" 체크</td></tr>
+      <tr><td class="nowrap">Git</td><td class="nowrap"><a href="https://git-scm.com/downloads/mac" target="_blank" rel="noopener">Mac ↗</a></td><td>Claude가 Bash 명령을 실행할 때 사용. Mac은 대부분 이미 있음. 없으면 처음 쓸 때 "명령어 라인 개발자 도구" 설치 창이 뜨니 <b>설치</b>를 누르면 됨</td></tr>
+      <tr><td class="nowrap">Python</td><td class="nowrap"><a href="https://www.python.org/downloads/" target="_blank" rel="noopener">다운로드 ↗</a></td><td>엑셀·데이터 정리 같은 자동화 작업과 Python 기반 MCP 실행에 사용. Mac은 내려받은 .pkg 파일을 열어 안내대로 설치. 끝나고 열리는 폴더의 <b>Install Certificates.command</b>를 더블클릭해 두면 인터넷 연결 오류를 막을 수 있음</td></tr>
       <tr><td class="nowrap">Node.js</td><td class="nowrap"><a href="https://nodejs.org/en/download" target="_blank" rel="noopener">다운로드 ↗</a></td><td>웹 화면·대시보드 실행과 Node 기반 MCP 실행에 사용. LTS 버전으로 설치</td></tr>
     </table></div>
 
@@ -612,7 +612,7 @@ pre { margin: 0; padding: 12px 16px 16px; overflow-x: auto; white-space: pre-wra
         <b>운영지원</b>: 발주서_재고확인, 온보딩_체크리스트<br>
         폴더를 만들고 파일을 옮겨보세요! 😊</div>
     </div>
-    <div class="mock-foot chat">👤 그 다음은 내가 직접: 파일 탐색기 열기 → 폴더 4개 만들기 → 파일 8개를 하나씩 끌어서 옮기기</div>
+    <div class="mock-foot chat">👤 그 다음은 내가 직접: Finder 열기 → 폴더 4개 만들기 → 파일 8개를 하나씩 끌어서 옮기기</div>
   </div>
   <ul>
     <li>Claude는 내 컴퓨터를 볼 수 없어서, <b>파일 목록을 내가 직접 복사해</b> 붙여넣어야 했습니다.</li>
@@ -636,7 +636,7 @@ pre { margin: 0; padding: 12px 16px 16px; overflow-x: auto; white-space: pre-wra
       <div class="act">🔍 결과 확인 중… <b>8개 모두 이동, 삭제·이름 변경 없음</b></div>
       <div class="bubble ai">정리를 마쳤어요. 폴더 4개에 파일 8개를 나눠 옮겼고, 지우거나 이름을 바꾼 파일은 없습니다.</div>
     </div>
-    <div class="mock-foot code">👤 내가 할 일: 파일 탐색기에서 결과가 맞는지 눈으로 확인하기</div>
+    <div class="mock-foot code">👤 내가 할 일: Finder에서 결과가 맞는지 눈으로 확인하기</div>
   </div>
   <ul>
     <li>파일 목록을 붙여넣지 않아도 Claude가 <b>폴더를 직접 열어 읽었습니다</b>.</li>
@@ -740,7 +740,7 @@ pre { margin: 0; padding: 12px 16px 16px; overflow-x: auto; white-space: pre-wra
   </div>
   <div class="table-wrap"><table>
     <tr><th>번호</th><th>위치</th><th>하는 일</th></tr>
-    <tr><td>①</td><td>사이드바</td><td><b>+ 새 세션</b>으로 새 작업 시작(<kbd>Ctrl</kbd>+<kbd>N</kbd>). 지난 세션을 눌러 이어서 작업. 아래 <b>사용자 지정</b>에서 Skill·커넥터 관리</td></tr>
+    <tr><td>①</td><td>사이드바</td><td><b>+ 새 세션</b>으로 새 작업 시작(<kbd>⌘</kbd>+<kbd>N</kbd>). 지난 세션을 눌러 이어서 작업. 아래 <b>사용자 지정</b>에서 Skill·커넥터 관리</td></tr>
     <tr><td>②</td><td>프로젝트 폴더 (입력창 아래 왼쪽)</td><td>Claude가 일할 <b>작업 폴더</b>를 고름. 첫 메시지를 보내기 전에 정하고, 폴더 이름이 맞는지 확인. 다른 폴더도 함께 봐야 하면 ⑥ <b>+ 버튼 &gt; 폴더 추가</b></td></tr>
     <tr><td>③</td><td>권한 모드 (입력창 아래 오른쪽)</td><td>Claude가 어디까지 묻지 않고 할지 정함 (자동, 수동, 편집 자동 수락, 계획)</td></tr>
     <tr><td>④</td><td>모델 선택 (입력창 아래 오른쪽)</td><td>모델과 생각의 깊이(effort)를 고름. 작업 중에도 바꿀 수 있음</td></tr>
@@ -827,7 +827,7 @@ pre { margin: 0; padding: 12px 16px 16px; overflow-x: auto; white-space: pre-wra
   <div class="note tip"><span class="note-k">💡 TIP</span><div>지금 작업과 상관없는 새 일은 사이드 채팅이 아니라 <b>+ 새 세션</b>으로 시작하세요.</div></div>
 
   <h3 id="p4-split">분할 보기: 두 세션을 한 화면에 나란히</h3>
-  <p>세션 두 개를 번갈아 눌러가며 볼 필요가 없습니다. 사이드바에서 세션의 <b>⋯ 메뉴(또는 마우스 오른쪽 클릭) &gt; 다음에서 열기 &gt; 분할 보기</b>를 누르면 화면이 반으로 나뉘어, 두 세션을 동시에 보면서 작업할 수 있습니다. 세션을 원하는 위치로 끌어다 놓아도 됩니다.</p>
+  <p>세션 두 개를 번갈아 눌러가며 볼 필요가 없습니다. 사이드바에서 세션의 <b>⋯ 메뉴(또는 <kbd>control</kbd>+클릭 · 트랙패드 두 손가락 클릭) &gt; 다음에서 열기 &gt; 분할 보기</b>를 누르면 화면이 반으로 나뉘어, 두 세션을 동시에 보면서 작업할 수 있습니다. 세션을 원하는 위치로 끌어다 놓아도 됩니다.</p>
   <div class="grid-3">
     <div class="box"><div class="k">예시 1</div><h4>보면서 지시하기</h4><p>왼쪽에 레퍼런스 정리 세션을 띄워두고, 오른쪽 시안 작업 세션에 지시</p></div>
     <div class="box"><div class="k">예시 2</div><h4>버전 비교</h4><p>국문 배너 세션과 영문 배너 세션을 나란히 놓고 톤 맞추기</p></div>
@@ -983,12 +983,12 @@ pre { margin: 0; padding: 12px 16px 16px; overflow-x: auto; white-space: pre-wra
   <div class="grid-4">
     <div class="box"><div class="k">.xlsx</div><h4>엑셀</h4><p>표와 숫자</p></div>
     <div class="box"><div class="k">.docx</div><h4>워드</h4><p>꾸민 문서</p></div>
-    <div class="box"><div class="k">.txt</div><h4>메모장</h4><p>글자만 있는 파일</p></div>
+    <div class="box"><div class="k">.txt</div><h4>텍스트 편집기</h4><p>글자만 있는 파일</p></div>
     <div class="box hl"><div class="k">.md</div><h4>마크다운</h4><p>글자 + 간단한 기호</p></div>
   </div>
-  <p><b>마크다운(Markdown)</b>은 메모장 파일처럼 글자만 들어 있는데, 몇 가지 <b>간단한 기호로 제목과 목록을 표시</b>하는 글쓰기 방식입니다. 같은 파일을 메모장으로 열면 기호가 그대로 보이고, 마크다운을 지원하는 화면에서는 제목과 목록으로 정리되어 보입니다.</p>
+  <p><b>마크다운(Markdown)</b>은 텍스트(.txt) 파일처럼 글자만 들어 있는데, 몇 가지 <b>간단한 기호로 제목과 목록을 표시</b>하는 글쓰기 방식입니다. 같은 파일을 텍스트 편집기로 열면 기호가 그대로 보이고, 마크다운을 지원하는 화면에서는 제목과 목록으로 정리되어 보입니다.</p>
   <div class="grid-2">
-    <div class="codebox" style="margin:0"><div class="code-head">메모장으로 열면 (작성한 모습)</div><pre># 회의록 정리 규칙
+    <div class="codebox" style="margin:0"><div class="code-head">텍스트 편집기로 열면 (작성한 모습)</div><pre># 회의록 정리 규칙
 
 ## 형식
 - 결정사항은 맨 위에 적는다
@@ -1016,21 +1016,21 @@ pre { margin: 0; padding: 12px 16px 16px; overflow-x: auto; white-space: pre-wra
   <h4>CLAUDE.md를 .md로 만드는 이유</h4>
   <div class="grid-2">
     <div class="box"><h4>AI가 이해하기 쉽습니다</h4><p>어디까지가 한 덩어리인지 기호로 구분돼 있어 AI가 정확히 읽습니다.</p></div>
-    <div class="box"><h4>누구나 열 수 있습니다</h4><p>특별한 프로그램 없이 메모장으로 열고 고칠 수 있습니다.</p></div>
+    <div class="box"><h4>누구나 열 수 있습니다</h4><p>특별한 프로그램 없이 Mac 기본 앱인 텍스트 편집기(TextEdit)로 열고 고칠 수 있습니다.</p></div>
   </div>
   <div class="note key"><span class="note-k">📌 핵심</span><div>마크다운은 <b>AI가 텍스트를 읽기에 가장 좋은 구조</b>로 꼽힙니다. AI가 학습한 웹 문서와 설명서 중 상당수가 마크다운으로 쓰여 있어 이 형식에 익숙하고, 제목과 목록으로 덩어리가 분명하게 나뉘어 있어 무엇이 중요한지, 어디까지가 한 항목인지 정확히 파악합니다. 꾸밈 정보가 섞인 워드나 PDF보다 내용만 깔끔하게 전달됩니다.</div></div>
-  <div class="note tip"><span class="note-k">💡 TIP</span><div>기호를 외울 필요는 없습니다. Claude에게 "마크다운으로 정리해줘"라고 하면 알아서 만들어줍니다. 우리는 <b>"제목과 목록으로 정리된 메모장 파일"</b> 정도로 이해하면 충분합니다.</div></div>
+  <div class="note tip"><span class="note-k">💡 TIP</span><div>기호를 외울 필요는 없습니다. Claude에게 "마크다운으로 정리해줘"라고 하면 알아서 만들어줍니다. 우리는 <b>"제목과 목록으로 정리된 텍스트 파일"</b> 정도로 이해하면 충분합니다.</div></div>
 
   <h3 id="p5-where">CLAUDE.md를 두는 곳과 적용 범위</h3>
   <div class="table-wrap"><table>
     <tr><th>구분</th><th>위치</th><th>적용 범위</th></tr>
-    <tr><td>내 PC 공통</td><td><code>C:\Users\내이름\.claude\CLAUDE.md</code></td><td>어느 폴더에서든 적용되는 나의 기본 태도와 선호</td></tr>
+    <tr><td>내 PC 공통</td><td><code>/Users/내이름/.claude/CLAUDE.md</code></td><td>어느 폴더에서든 적용되는 나의 기본 태도와 선호</td></tr>
     <tr><td>프로젝트</td><td><code>작업폴더/CLAUDE.md</code></td><td>이 폴더에서만 적용되는 업무 기준. 팀과 공유</td></tr>
     <tr><td>하위 폴더</td><td><code>작업폴더/하위폴더/CLAUDE.md</code></td><td>Claude가 그 하위 폴더의 파일을 다룰 때 추가로 읽음</td></tr>
   </table></div>
-  <p class="muted">※ <code>.claude</code>처럼 점(.)으로 시작하는 폴더는 파일 탐색기에서 숨겨져 보이지 않을 수 있습니다. 직접 찾기 어렵다면 Claude에게 "내 PC 공통 CLAUDE.md를 만들어줘"라고 요청하면 됩니다.</p>
+  <p class="muted">※ <code>.claude</code>처럼 점(.)으로 시작하는 폴더는 Finder에서 숨겨져 보이지 않습니다. Finder에서 <kbd>⌘</kbd>+<kbd>Shift</kbd>+<kbd>.</kbd>(마침표)를 누르면 숨김 폴더가 보이고, 한 번 더 누르면 다시 숨겨집니다. 내 이름으로 된 홈 폴더는 <kbd>⌘</kbd>+<kbd>Shift</kbd>+<kbd>H</kbd>로 바로 열립니다. 직접 찾기 어렵다면 Claude에게 "내 PC 공통 CLAUDE.md를 만들어줘"라고 요청하면 됩니다.</p>
   <div class="note key"><span class="note-k">📌 핵심</span><div>여러 파일이 있으면 하나가 덮어쓰는 게 아니라 <b>모두 합쳐서</b> 읽습니다.</div></div>
-  <div class="note tip"><span class="note-k">💡 만드는 법</span><div>가장 쉬운 방법은 Claude에게 "이 작업 바탕으로 CLAUDE.md 만들어줘"라고 요청하는 것입니다. 입력창에 <code>/init</code>을 입력하면 Claude가 폴더를 살펴보고 초안을 만들어줍니다. 만든 뒤에는 메모장으로 열어 바로 고칠 수 있습니다. 메모장으로 직접 만들 때는 UTF-8, 파일 형식 "모든 파일"로 저장하세요. CLAUDE.md.txt로 저장되는 실수가 흔합니다.</div></div>
+  <div class="note tip"><span class="note-k">💡 만드는 법</span><div>가장 쉬운 방법은 Claude에게 "이 작업 바탕으로 CLAUDE.md 만들어줘"라고 요청하는 것입니다. 입력창에 <code>/init</code>을 입력하면 Claude가 폴더를 살펴보고 초안을 만들어줍니다. 만든 뒤에는 텍스트 편집기로 열어 바로 고칠 수 있습니다. 텍스트 편집기로 직접 만들 때는 먼저 <b>포맷 &gt; 일반 텍스트로 만들기</b>(<kbd>⌘</kbd>+<kbd>Shift</kbd>+<kbd>T</kbd>)를 누르고, 저장 창에서 <b>"확장자가 지정되지 않은 경우 .txt 사용"</b> 체크를 끈 뒤 저장하세요. 그대로 두면 CLAUDE.md.rtf나 CLAUDE.md.txt로 저장되는 실수가 흔합니다.</div></div>
 
   <h3 id="p5-prompt">목표는 채팅으로, 기준은 CLAUDE.md로</h3>
   <div class="table-wrap"><table>
@@ -1246,8 +1246,8 @@ outputs/     결과물 저장 위치
   </table></div>
   <div class="note tip"><span class="note-k">💡 예시</span><div>"보고서는 표 중심, 숫자는 원본 유지, 외부 전송 금지"는 <b>CLAUDE.md</b>에, "주간 보고서는 이 양식으로 이 순서대로 작성"은 <b>주간보고 Skill</b>에 둡니다. 둘은 경쟁하지 않고 함께 쓰입니다.</div></div>
 
-  <h3 id="p7-why">메모장에 저장한 프롬프트의 한계</h3>
-  <p>잘 쓴 긴 프롬프트를 메모장에 두고 매번 붙여넣는 방법도 있지만, 금방 한계가 옵니다. Skill은 이 문제를 파일로 풀어줍니다.</p>
+  <h3 id="p7-why">메모 앱에 저장한 프롬프트의 한계</h3>
+  <p>잘 쓴 긴 프롬프트를 메모 앱에 두고 매번 붙여넣는 방법도 있지만, 금방 한계가 옵니다. Skill은 이 문제를 파일로 풀어줍니다.</p>
   <div class="table-wrap"><table>
     <tr><th>문제</th><th>나타나는 모습</th></tr>
     <tr><td>기준이 빠짐</td><td>복사하다 한 줄만 놓쳐도 그날 결과가 조용히 달라짐</td></tr>
@@ -1308,9 +1308,18 @@ report-writing/
   </table></div>
   <div class="table-wrap"><table>
     <tr><th>설치 위치</th><th>방법</th><th>적용 범위</th></tr>
-    <tr><td>Claude 앱 (웹 · Desktop)</td><td>사이드바 <b>사용자 지정 &gt; Skills</b>에서 업로드(폴더를 ZIP으로 묶어서) 후 토글 켜기</td><td>내 계정 전체 (Chat · Code)</td></tr>
-    <tr><td>작업 폴더 안</td><td>Claude에게 "이 폴더 전용 Skill로 저장해줘"라고 요청. 폴더 안 <code>.claude/skills/</code>에 저장됨</td><td>이 폴더를 쓰는 Code 탭 세션</td></tr>
+    <tr><td>Claude 앱 (웹 · Desktop)</td><td>사이드바 <b>사용자 지정 &gt; Skills</b>에서 업로드 후 토글 켜기. ZIP은 Finder에서 Skill 폴더를 <kbd>control</kbd>+클릭 &gt; <b>압축</b>으로 만듦</td><td>내 계정 전체 (Chat · Code)</td></tr>
+    <tr><td>작업 폴더 안</td><td>Claude에게 "이 폴더 전용 Skill로 저장해줘"라고 요청. <code>작업폴더/.claude/skills/Skill이름/SKILL.md</code>로 저장됨</td><td>이 폴더를 쓰는 Code 탭 세션</td></tr>
   </table></div>
+  <div class="codebox"><div class="code-head">작업 폴더 안에 Skill을 둔 모습</div><pre>봄배너_작업/                 ← Code 탭에서 연 작업 폴더
+├── CLAUDE.md
+├── 요청서.md
+└── .claude/                 ← 점(.)으로 시작해 Finder에서 숨겨짐
+    └── skills/
+        └── banner-copy/     ← Skill 폴더 하나
+            ├── SKILL.md
+            └── references/</pre></div>
+  <p class="muted">※ 실제 경로 예: <code>/Users/내이름/Desktop/봄배너_작업/.claude/skills/banner-copy/SKILL.md</code>. Finder에서 <code>.claude</code> 폴더가 안 보이면 <kbd>⌘</kbd>+<kbd>Shift</kbd>+<kbd>.</kbd>(마침표)를 누르세요. 작업 폴더를 통째로 팀에 공유하면 Skill도 함께 넘어갑니다.</p>
   <div class="note tip"><span class="note-k">💡 TIP</span><div>자동으로는 안 열리는데 이름을 말하면 잘 된다면, Skill이 틀린 게 아니라 <b>Skill 설명 문장을 더 구체적으로 고쳐야 한다는 신호</b>입니다. 업로드 후 토글을 안 켜는 실수도 흔합니다.</div></div>
 
   <h3 id="p7-safety">남이 만든 Skill은 켜기 전에 읽습니다</h3>
@@ -1355,7 +1364,7 @@ report-writing/
         <ul>
           <li><b>Q1. CLAUDE.md</b>: 어떤 일을 하든 늘 지킬 기준</li>
           <li><b>Q2. Skill</b>: 그 일을 할 때만 필요한 절차와 양식</li>
-          <li><b>Q3. B</b>: 50쪽 CLAUDE.md는 대화마다 통째로 읽혀서 토큰을 쓰고, 중요한 기준이 묻힙니다. 스킬은 필요한 것만 그때 열립니다. "왜 B를 골랐어요?"라고 물으면 이 답이 참가자 입에서 나옵니다</li>
+          <li><b>Q3. B</b>: 50쪽 CLAUDE.md는 대화마다 통째로 읽혀서 토큰을 쓰고, 중요한 기준이 묻힙니다. 스킬은 필요한 것만 그때 열립니다.</li>
         </ul>
       </div></details>
     </div>
